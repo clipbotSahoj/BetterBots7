@@ -360,7 +360,7 @@ function initJoinForm() {
         throw new Error('submission failed');
       }
     } catch (err) {
-      errorEl.textContent = "Something went wrong sending your message — please try again, or email sahojpatkar@gmail.com directly.";
+      errorEl.textContent = "Something went wrong sending your message — please try again, or email betterbots7@gmail.com directly.";
       errorEl.hidden = false;
       submitBtn.disabled = false;
       submitBtn.textContent = 'Send';
