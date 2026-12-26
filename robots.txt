@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clipbotsahoj.github.io/BetterBots7/sitemap.xml
+Sitemap: https://better-bots7.vercel.app/sitemap.xml
