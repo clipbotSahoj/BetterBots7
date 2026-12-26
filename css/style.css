@@ -1214,3 +1214,156 @@ section {
 @media (max-width: 720px) {
   .lightbox-prev, .lightbox-next { width: 40px; height: 40px; font-size: 1.25rem; }
 }
+
+/* ==========================================================================
+   2026 season additions: button rows, highlights, meets, funding, impact
+   ========================================================================== */
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.page-hero-sub + .btn-row { margin-top: var(--space-4); }
+
+.highlight-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.highlight-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  color: var(--color-body);
+  line-height: 1.6;
+}
+
+.highlight-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--color-primary);
+  box-shadow: 0 0 10px rgba(125, 211, 252, 0.5);
+}
+
+.highlight-list strong { color: var(--color-fg); font-weight: 600; }
+
+.highlight-list-lg { max-width: 720px; font-size: var(--text-lg); }
+
+.about-body strong { color: var(--color-fg); }
+
+.intro-photo-card-wide { aspect-ratio: 4 / 3; }
+
+.fact-value a { color: var(--color-primary); }
+.fact-value a:hover { text-decoration: underline; }
+
+/* Funding CTA */
+.funding-section { padding-top: var(--space-8); }
+
+.cta-card-wide {
+  max-width: none;
+  padding: var(--space-8) var(--space-6);
+  border-color: rgba(125, 211, 252, 0.35);
+  background:
+    radial-gradient(circle at 85% 0%, rgba(125, 211, 252, 0.14), transparent 55%),
+    var(--color-surface);
+  box-shadow: 0 0 48px rgba(125, 211, 252, 0.08);
+}
+
+.cta-card-wide .eyebrow { margin-bottom: var(--space-2); }
+
+.cta-card-wide .cta-card-title {
+  font-size: clamp(var(--text-2xl), 4vw, var(--text-3xl));
+  max-width: 720px;
+}
+
+.cta-card-wide .cta-card-body {
+  font-size: var(--text-lg);
+  max-width: 680px;
+  margin-bottom: var(--space-4);
+}
+
+@media (max-width: 560px) {
+  .cta-card-wide { padding: var(--space-4) var(--space-3); }
+}
+
+/* League meets */
+.meet-grid,
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.meet-card,
+.impact-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  transition: border-color var(--dur-base) var(--ease-out), transform var(--dur-base) var(--ease-out);
+}
+
+.meet-card:hover,
+.impact-card:hover {
+  border-color: var(--color-border-strong);
+  transform: translateY(-4px);
+}
+
+.meet-date {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.meet-name,
+.impact-title {
+  font-size: var(--text-xl);
+  color: var(--color-fg);
+}
+
+.meet-detail { color: var(--color-muted); font-size: var(--text-sm); }
+
+.meet-result {
+  margin-top: var(--space-1);
+  color: var(--color-body);
+}
+
+.meet-result strong { color: var(--color-win); }
+
+.impact-body { color: var(--color-body); line-height: 1.6; }
+
+.data-source {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+/* Current-season timeline node */
+.timeline-node-current {
+  border-color: rgba(125, 211, 252, 0.45);
+  box-shadow: 0 0 32px rgba(125, 211, 252, 0.12);
+}
+
+.timeline-node-current .timeline-season { color: var(--color-primary); }
+
+@media (max-width: 960px) {
+  .timeline-track { flex-direction: column; }
+  .timeline-connector { width: 2px; height: 32px; }
+}

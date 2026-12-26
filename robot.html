@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="icon" type="image/png" href="images/favicon.png?v=4">
-  <link rel="stylesheet" href="css/style.css?v=16">
+  <link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
 
@@ -52,6 +52,28 @@
         <h2 class="section-title reveal">Robot Breakdown</h2>
 
         <div class="spec-accordion">
+
+          <div class="spec-item reveal">
+            <button class="spec-trigger" aria-expanded="false" aria-controls="spec-panel-biobuzz" id="spec-trigger-biobuzz">
+              <span class="spec-trigger-title">
+                <span class="spec-trigger-season">BIOBUZZ — 2026 · Current</span>
+                <span class="spec-trigger-name">Turret Tracker</span>
+              </span>
+              <span class="spec-trigger-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="spec-panel" id="spec-panel-biobuzz" role="region" aria-labelledby="spec-trigger-biobuzz">
+              <div class="spec-panel-inner">
+                <dl class="spec-list">
+                  <div class="spec-row"><dt>Drivetrain</dt><dd>Mecanum, for full omnidirectional movement around the field</dd></div>
+                  <div class="spec-row"><dt>Intake</dt><dd>Full-width roller intake with compliant rubber fingers that grab pollen off the floor from any angle</dd></div>
+                  <div class="spec-row"><dt>Turret</dt><dd>Rotating turret on a large ring gear carrying the scoring mechanism, so the robot can aim without turning its chassis</dd></div>
+                  <div class="spec-row"><dt>Tracking</dt><dd>A camera on the turret tracks the goal and turns the turret to stay on target while the driver keeps moving</dd></div>
+                  <div class="spec-row"><dt>Electronics</dt><dd>REV Robotics Control Hub + Expansion Hub, servo and motor actuation</dd></div>
+                  <div class="spec-row"><dt>Results</dt><dd>9–0–1 record, 3rd in the Central NJ League, best OPR 38.08</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
 
           <div class="spec-item reveal">
             <button class="spec-trigger" aria-expanded="false" aria-controls="spec-panel-decode-1" id="spec-trigger-decode-1">
@@ -113,6 +135,27 @@
             </div>
           </div>
 
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <span class="eyebrow reveal">2026 — BioBuzz</span>
+        <h2 class="section-title reveal">This Year's Robot</h2>
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" data-caption="2026 turret robot: camera-guided turret above the roller intake">
+            <img src="images/gallery/2026-robot-turret-intake.jpg" alt="BetterBots7's 2026 robot from the front, showing the camera-mounted turret on a green ring gear above a yellow-fingered roller intake" loading="lazy">
+            <span class="gallery-item-caption">Turret + Intake</span>
+          </button>
+          <button class="gallery-item reveal" data-caption="2026 robot in the pit at the December 12 league meet">
+            <img src="images/gallery/2026-robot-pit-front.jpg" alt="BetterBots7's 2026 robot with its 25907 number plate on the pit table, a team member working behind it" loading="lazy">
+            <span class="gallery-item-caption">#25907 in the Pit</span>
+          </button>
+          <button class="gallery-item reveal" data-caption="2026 robot side view: mecanum drive and turret">
+            <img src="images/gallery/2026-robot-pit-side.jpg" alt="Side view of BetterBots7's 2026 robot showing the mecanum wheels, intake fingers and turret" loading="lazy">
+            <span class="gallery-item-caption">Side View</span>
+          </button>
         </div>
       </div>
     </section>
